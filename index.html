@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="موسوعة بحر: مساحة عربية مفتوحة للمعرفة والعلوم والفكر.">
+  <title>موسوعة بحر</title><link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+<header class="top"><a class="brand" href="#home">بَحر<span>موسوعة المعرفة</span></a><nav><a href="#sections">الأقسام</a><a href="#about">عن الموسوعة</a><button id="authOpen" class="outline">دخول القراء</button></nav></header>
+<main id="home">
+<section class="hero"><div class="eyebrow">المعرفة حقٌّ للجميع</div><h1>افتح باباً…<br><em>واكتشف عالماً.</em></h1><p>موسوعة عربية تسعى إلى جمع العلوم والمعارف، وتقديمها بعمق ووضوح، من أبسط الأسئلة إلى أعقد الأفكار.</p><a class="primary" href="#sections">استكشف الأقسام</a></section>
+<section class="intro" id="about"><div><span class="eyebrow">رؤية الموسوعة</span><h2>ليست المعرفة معلوماتٍ متفرقة، بل خريطة مترابطة.</h2></div><p>نطمح إلى بناء مرجع معرفي منظم، يشرح المفاهيم، ويعرض تاريخها ونظرياتها وتطبيقاتها، ويميّز بين الحقيقة العلمية والفرضية والرأي.</p></section>
+<section id="sections" class="sections"><div class="section-head"><div><span class="eyebrow">خريطة المعرفة</span><h2>أبواب الموسوعة</h2></div><input id="search" type="search" placeholder="ابحث عن قسم…" aria-label="ابحث عن قسم"></div><div id="grid" class="grid"></div></section>
+<section class="note"><h2>المعرفة تبدأ بسؤال.</h2><p>اختر مجالاً يثير فضولك، وسنواصل بناء محتواه وتوثيقه خطوةً خطوة.</p></section>
+</main>
+<footer><strong>بَحر</strong><span>موسوعة عربية مفتوحة للمعرفة</span><small>نسخة تأسيسية قيد التطوير</small></footer>
+<dialog id="authDialog"><form method="dialog" class="dialog-close"><button aria-label="إغلاق">×</button></form><span class="eyebrow">مجتمع القراء</span><h2 id="authTitle">إنشاء حساب قارئ</h2><p class="muted">أنشئ حساباً لحفظ تجربتك في الموسوعة.</p><form id="authForm"><label>البريد الإلكتروني<input id="email" type="email" required autocomplete="email" placeholder="name@example.com"></label><label>كلمة المرور<input id="password" type="password" required minlength="6" autocomplete="new-password" placeholder="6 أحرف على الأقل"></label><button class="primary" id="authSubmit" type="submit">إنشاء حساب</button></form><button id="switchAuth" class="text-button">لديك حساب؟ سجّل الدخول</button><p id="authMessage" role="status"></p></dialog>
+<script src="app.js"></script>
+</body></html>
